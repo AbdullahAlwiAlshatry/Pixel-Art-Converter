@@ -1,0 +1,16 @@
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\bin\Debug\Convert PNG Image To PixelArt.exe.config
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\bin\Debug\Convert PNG Image To PixelArt.exe
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\bin\Debug\Convert PNG Image To PixelArt.pdb
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert PNG Image To PixelArt.csproj.SuggestedBindingRedirects.cache
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert_PNG_Image_To_PixelArt.Form1.resources
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert_PNG_Image_To_PixelArt.Properties.Resources.resources
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert PNG Image To PixelArt.csproj.GenerateResource.cache
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert PNG Image To PixelArt.csproj.CoreCompileInputs.cache
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert PNG Image To PixelArt.exe
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert PNG Image To PixelArt.pdb
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\bin\Debug\ImageProcessor.dll
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\bin\Debug\System.ValueTuple.dll
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\bin\Debug\ImageProcessor.xml
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\bin\Debug\System.ValueTuple.xml
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert PNG Image To PixelArt.csproj.CopyComplete
+C:\Users\oopbi\Desktop\Convert PNG Image To PixelArt\Convert PNG Image To PixelArt\obj\Debug\Convert PNG Image To PixelArt.csproj.AssemblyReference.cache

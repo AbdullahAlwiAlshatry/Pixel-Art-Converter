@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "09344a63-ce11-4280-a47a-071c14a24ef9": {
+      "ProjectGuid": "09344a63-ce11-4280-a47a-071c14a24ef9",
+      "DisplayName": "Convert PNG Image To PixelArt",
+      "ColorIndex": 0
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    }
+  },
+  "NextColorIndex": 1
+}
